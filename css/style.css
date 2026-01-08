@@ -1,0 +1,309 @@
+html, body {
+    height: 100%;
+    background-color: #F5F6F9;
+}
+
+body {
+    margin-top: 0px;
+    margin-left: 200px;
+}
+
+/* NavBar */
+#navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background: #2A2B30;
+}
+
+#navbar .current {
+    text-decoration: underline;
+    text-decoration-color: #F33134;
+}
+
+#navbar .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+#navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+#navbar li {
+    margin: 15px 0;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#navbar a.logo {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+}
+
+/* Home */
+/* Hero Section */
+.hero { 
+  height: 60vh; 
+  background-image: linear-gradient(#F33134, #2A2B30); 
+  color: #1F2024;
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.hero-text h1 {
+  text-align: left;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* Navigation Boxes */
+.nav-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.box {
+  width: 250px;
+  height: 150px;
+  background-color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.box h2 {
+  font-size: 20px;
+}
+
+
+
+/* Contact */
+.contact {
+    padding: 60px 40px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact h2 {
+    color: #000000;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    max-width: 900px;
+    margin-top: 30px;
+}
+
+/* Info */
+.contact-info {
+    flex: 1;
+}
+
+.contact-info p {
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.contact-info i {
+    margin-right: 10px;
+    color: #4da3ff;
+}
+
+.contact-info a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.fas.fa-envelope,
+.fas.fa-phone,
+.fab.fa-github {
+  color: #F33134 !important;
+}
+
+/* Projects container */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.project {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+
+  border: 1px solid #B0B3B3; 
+  padding: 25px; 
+  border-radius: 12px; 
+  background-color: #CCCFCF; 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+
+.project.reverse {
+  flex-direction: row-reverse;
+}
+
+.project-image img {
+  width: 240px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #ccc;
+  flex-shrink: 0;
+}
+
+.project-content {
+  flex: 1;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-content h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.project-content p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.project-link {
+  align-self: flex-start;
+  padding: 8px 16px;
+  background-color: #F33134;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.project-link:hover {
+  background-color: #C22A2A;
+}
+
+/* About */
+.about-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 150px;
+}
+
+.profile-left img {
+  width: 150px;
+  height: 150px;
+  border-radius: 5%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.cv-button {
+  padding: 10px 20px;
+  background-color: #F33134;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.profile-right {
+  flex: 1;
+}
+
+.profile-right h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.profile-right p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+/* Info columns */
+.info-columns {
+  display: flex;
+  gap: 30px;
+}
+
+.info-box {
+  flex: 1;
+  background-color: #CCCFCF;
+  border: 2px solid #B0B3B3;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.info-box h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.info-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-box ul li {
+  margin-bottom: 10px;
+  color: #333;
+}
+ 
